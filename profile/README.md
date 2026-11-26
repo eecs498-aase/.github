@@ -49,7 +49,6 @@ Course sources are private. Enrolled students receive their own repositories by 
 
 - 🌐 [Course website](https://eecs498-aase.github.io/) · [Syllabus](https://eecs498-aase.github.io/syllabus.html) · [FAQ](https://eecs498-aase.github.io/faq.html)
 - 🎧 [Podcast](https://eecs498-aase.github.io/podcast/) · a short Brief before each lecture, a Deep Dive after
-- 📬 [eecs-aase-staff@umich.edu](mailto:eecs-aase-staff@umich.edu)
 
 ---
 
